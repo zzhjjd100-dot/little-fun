@@ -12,4 +12,4 @@
 
 **👉 [点这里玩](https://zzhjjd100-dot.github.io/little-fun/)**
 
-[游戏说明与操作](games/congress-fight/README.md)
+[Release v0.1.0（含离线 zip 下载）](https://github.com/zzhjjd100-dot/little-fun/releases/tag/v0.1.0) · [游戏说明与操作](games/congress-fight/README.md)
